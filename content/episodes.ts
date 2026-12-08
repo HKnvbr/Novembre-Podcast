@@ -23,7 +23,7 @@ export const episodes: Episode[] = [
     slug: 'reck',
     episodeNumber: 1,
     // Textes repris des descriptions publiées sur Ausha et YouTube.
-    title: 'Faire vivre 140 ans d’histoire',
+    title: 'Derrière la marque Reck avec Thomas Riegert | #1',
     excerpt:
       'Comment fait-on vivre une marque que l’on n’a pas créée ? Thomas Riegert, cinquième génération de Reck, raconte l’histoire de cette maison de torréfaction et ce qui se transmet au fil des générations.',
     description: [
