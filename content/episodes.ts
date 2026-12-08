@@ -94,7 +94,7 @@ export const episodes: Episode[] = [
     slug: 'kunegel',
     episodeNumber: 2,
     // Textes repris de la description publiée sur YouTube.
-    title: 'Du camion de lait aux 600 autocars',
+    title: 'Derrière la marque Kunegel avec Michelle et Daniel Kunegel | #2',
     excerpt:
       'Tout commence en 1934 avec un camion de ramassage de lait. Michelle et Daniel Kunegel, troisième génération, racontent comment les entreprises LK sont passées du lait aux voyageurs.',
     description: [
@@ -107,7 +107,7 @@ export const episodes: Episode[] = [
     guest: {
       name: 'Michelle et Daniel Kunegel',
       role: 'Dirigeants',
-      company: 'LK Kunegel',
+      company: 'Kunegel',
       bio: 'Troisième génération aux commandes des entreprises LK : près de 900 collaborateurs, 600 autocars et les agences de voyages LK Tours.',
     },
     // Miniature de la vidéo, en attendant les photos de tournage.
