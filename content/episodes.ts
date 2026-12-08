@@ -89,4 +89,50 @@ export const episodes: Episode[] = [
       },
     ],
   },
+  {
+    id: 'ep-02',
+    slug: 'kunegel',
+    episodeNumber: 2,
+    // Textes repris de la description publiée sur YouTube.
+    title: 'Du camion de lait aux 600 autocars',
+    excerpt:
+      'Tout commence en 1934 avec un camion de ramassage de lait. Michelle et Daniel Kunegel, troisième génération, racontent comment les entreprises LK sont passées du lait aux voyageurs.',
+    description: [
+      'Tout commence en 1934 avec un camion de ramassage de lait. Aujourd’hui, les entreprises LK comptent près de 900 collaborateurs, 600 autocars et les agences de voyages LK Tours.',
+      'Pour ce deuxième épisode de Derrière la marque, je reçois Michelle et Daniel Kunegel, troisième génération aux commandes. Ils me racontent comment leur grand-père est passé du lait aux voyageurs, pourquoi ils ont refusé certaines modes, comment ils ont traversé le Covid en protégeant leurs équipes et ce qu’ils préparent pour la quatrième génération.',
+    ],
+    publishedAt: '2026-12-08',
+    duration: 3814,
+    topics: ['Marque', 'Transmission'],
+    guest: {
+      name: 'Michelle et Daniel Kunegel',
+      role: 'Dirigeants',
+      company: 'LK Kunegel',
+      bio: 'Troisième génération aux commandes des entreprises LK : près de 900 collaborateurs, 600 autocars et les agences de voyages LK Tours.',
+    },
+    // Miniature de la vidéo, en attendant les photos de tournage.
+    coverImage: {
+      src: '/episodes/kunegel-video.jpg',
+      alt: 'Frédéric Cronenberger aux côtés de Michelle et Daniel Kunegel.',
+      width: 1280,
+      height: 720,
+    },
+    audioUrl: AUDIO,
+    audioBytes: 1280044,
+    youtubeId: 'VO_hmmgAUbk',
+    videoPoster: {
+      src: '/episodes/kunegel-video.jpg',
+      alt: 'Frédéric Cronenberger aux côtés de Michelle et Daniel Kunegel.',
+      width: 1280,
+      height: 720,
+    },
+    platforms: {
+      spotify: 'https://open.spotify.com/show/5JNHYFyVvkOE84g0yvbePK',
+      apple: 'https://podcasts.apple.com/fr/podcast/derriere-la-marque-le-podcast/id6823126719',
+      youtube: 'https://www.youtube.com/watch?v=VO_hmmgAUbk',
+      deezer: 'https://www.deezer.com/show/1003670492',
+      amazon: 'https://music.amazon.com/podcasts/81d78f2e-3439-48fd-93c8-57eb7c4aa3c8',
+    },
+    resources: [],
+  },
 ];
